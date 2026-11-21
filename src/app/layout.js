@@ -12,7 +12,7 @@ const poppinsSans = Poppins({
 
 export const metadata = {
   title: "HARSH KOSHTA",
-  description: "Harsh Koshta is a Video Editor and UI/UX Designer based in Jabalpur, Madhya Pradesh, India. He specializes in creating visually appealing and user-friendly edits using modern editing technologies.",
+  description: "Harsh Koshta is a Video Editor and Graphic Designer based in Jabalpur, Madhya Pradesh, India. He specializes in creating visually appealing and user-friendly edits using modern editing technologies.",
 };
 
 export default function RootLayout({ children }) {

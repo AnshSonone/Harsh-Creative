@@ -82,7 +82,7 @@ const pricingCards = [
     line: "Premium editing with dynamic, polished color grading sound design and visual storytelling.",
     servies: [
       "Up to 30 sec Reel / Short",
-      "Pro color grading (DaVinci)",
+      "Pro color grading",
       "Dynamic cuts & transitions",
       "Captions / text overlays",
       "Audio mix & music sync",
@@ -551,7 +551,7 @@ export default function Home() {
         <div className="px-14" id="contact">
           <div className="space-y-2 my-16">
             <h3 className="text-[#c8f400] font-semibold text-sm">
-              // WHAT I OFFER
+              // CONNECT WITH ME
             </h3>
             <h2 className="text-5xl font-bold">LET'S WORK</h2>
           </div>
