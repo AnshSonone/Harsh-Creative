@@ -361,7 +361,7 @@ export default function Home() {
               <div className="space-y-10 my-12 text-gray-400">
                 <p>
                   I'm <span className="text-white font-bold">Harsh</span>, a
-                  freelance video editor from Madhya Pradesh, India with{" "}
+                  freelance video editor from Jabalpur, Madhya Pradesh, India with{" "}
                   <span className="text-white font-bold">1.5 years</span> of
                   hands-on experience turning raw footage into scroll-stopping
                   short-form content.
